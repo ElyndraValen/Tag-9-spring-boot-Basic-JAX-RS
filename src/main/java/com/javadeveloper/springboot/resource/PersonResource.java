@@ -25,8 +25,8 @@ import java.util.List;
  */
 @Component
 @Path("/persons")
-//@Produces(MediaType.APPLICATION_JSON)
-//@Consumes(MediaType.APPLICATION_JSON)
+@Produces(MediaType.APPLICATION_JSON)
+@Consumes(MediaType.APPLICATION_JSON)
 public class PersonResource {
 
     private final PersonService personService;

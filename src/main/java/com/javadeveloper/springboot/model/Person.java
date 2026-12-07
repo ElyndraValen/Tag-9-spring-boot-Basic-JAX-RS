@@ -1,6 +1,7 @@
 package com.javadeveloper.springboot.model;
 
 import jakarta.persistence.*;
+import jakarta.xml.bind.annotation.XmlRootElement;
 import java.time.LocalDateTime;
 
 /**
@@ -9,6 +10,7 @@ import java.time.LocalDateTime;
  */
 @Entity
 @Table(name = "persons")
+@XmlRootElement // nötig, damit /persons/flexible auch XML (List<Person>) liefern kann
 public class Person {
 
     @Id

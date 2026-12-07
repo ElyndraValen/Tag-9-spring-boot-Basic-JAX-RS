@@ -38,7 +38,8 @@ Du lernst, wie du REST APIs mit **Java Standards** statt Spring-spezifischen Ann
 ### 1. Projekt klonen/herunterladen
 
 ```bash
-cd spring-boot-basic-tag9
+cd spring-boot-basic-tag9                    # ZIP von java-developer.online
+# oder: cd Tag-9-spring-boot-Basic-JAX-RS-main   (ZIP von GitHub)
 ```
 
 ### 2. Maven Build
